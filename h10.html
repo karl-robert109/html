@@ -8,15 +8,42 @@
 <body>
     <h1>Õpilase reg.vorm</h1>
     <form action="#">
-        <label for="nimi">Eesnimi</label><br>
-        <input type="text"  id="nimi" name="enimi" maxlength="30" placeholder="nt Jüri" required><br>
+        <fieldset>
+            <legend>Isikuandmed</legend>
+            <label for="nimi">Eesnimi</label><br>
+            <input type="text"  id="nimi" name="enimi" maxlength="30" placeholder="nt Jüri" required><br>
+            <br>
+            <label for="nimi">Perenimi</label><br>
+            <input type="text"  id="pnimi" name="pnimi" maxlength="30" placeholder="nt Jüri" required><br>
+            <br>
+            <label for="kp">Sünnikuupäev</label><br>
+            <input type="date" id="kp" name="kp" min="1950-01-01" max="2025-12-31" required value="1980-01-01">
+            <br>
+            <br>
+            <label for="sugu">Sugu</label><br>
+            <input type="radio" id="sugu" name="sugu">Mees
+            <input type="radio" id="sugu" name="sugu">Naine
+            <input type="radio" id="sugu" name="sugu">Muu
+        </fieldset>
+        <fieldset>
+            <legend>Muu info</legend>
+            <label for="huvi">Huvialad</label><br>
+            <input type="checkbox" id="huvi" name="Joonistamine"> Joonistamine
+            <input type="checkbox" id="huvi" name="Joonistamine"> Tantsimine
+            <input type="checkbox" id="huvi" name="Joonistamine"> Laulmine
+            <br>
+            <br>
+            <label for="varv">Eelistused teemavärv</label>
+            <input type="color" id="varv" name="varv">
+            <br>
+            <br>
+            <label for="dok">Dokumendid (pdf või pilt)</label><br>
+            <input type="file" name="dok" id="dok" accept=".jpg,.png,.pdf">
+        </fieldset>
+
+
+
         <br>
-        <br>
-
-
-
-
-
         <input type="submit" name="Saada" value="Saada">
         <input type="reset" name="Tühjenda" value="Tühjenda">
     </form>
